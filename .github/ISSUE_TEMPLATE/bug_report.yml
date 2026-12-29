@@ -5,8 +5,9 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for taking the time. You can write in English or Russian. Security issues go to [SECURITY.md](https://github.com/5DHelLD5/dynamic-audio-releases/blob/main/SECURITY.md), not here.
-        Спасибо! Можно писать по-русски. Об уязвимостях сообщайте приватно, как описано в SECURITY.md.
+        You can write in English or Russian. Check [troubleshooting](https://github.com/5DHelLD5/dynamic-audio-releases/blob/main/SUPPORT.md) first. [Report security issues privately](https://github.com/5DHelLD5/dynamic-audio-releases/security/advisories/new).
+
+        Можно писать по-русски. Сначала загляните в [справку](https://github.com/5DHelLD5/dynamic-audio-releases/blob/main/SUPPORT.md#помощь). [Об уязвимостях сообщайте приватно](https://github.com/5DHelLD5/dynamic-audio-releases/security/advisories/new).
   - type: textarea
     id: what
     attributes:
@@ -27,7 +28,6 @@ body:
     attributes:
       label: Dynamic Audio version · Версия Dynamic Audio
       description: Settings → About. · Настройки → О программе.
-      placeholder: "2.0"
     validations:
       required: true
   - type: input
@@ -42,8 +42,14 @@ body:
     attributes:
       label: Mac model · Модель Mac
       placeholder: 'MacBook Pro 14", M1 Pro'
+  - type: input
+    id: setup
+    attributes:
+      label: Player and display · Плеер и экран
+      description: Include these if the problem involves music or the island’s position. · Если проблема связана с музыкой или положением острова.
+      placeholder: Apple Music, MacBook Air + Studio Display
   - type: textarea
     id: extra
     attributes:
       label: Screenshots or anything else · Скриншоты и другие подробности
-      description: Drag images here. Please hide anything private. · Перетащите сюда картинки. Скройте личное.
+      description: This report is public. Hide personal details, clipboard contents and project names. · Отчёт будет виден всем. Скройте личные данные, содержимое буфера и названия проектов.

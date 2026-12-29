@@ -1,180 +1,142 @@
 <p align="center">
-  <img src="assets/hero-en.svg" width="100%" alt="Dynamic Audio: an island for the MacBook notch">
+  <strong>English</strong> · <a href="README.ru.md">Русский</a> &nbsp; · &nbsp; <a href="https://web.tribute.tg/d/TQG">Support the author</a>
 </p>
 
 <p align="center">
-  <b>English</b> · <a href="README.ru.md">Русский</a>
+  <picture>
+    <source media="(max-width: 640px)" srcset="assets/cover-small.webp">
+    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/player-en.webp">
+    <img src="assets/cover.webp" alt="Dynamic Audio with the Record player, album artwork and a live spectrum" width="100%">
+  </picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/5DHelLD5/dynamic-audio-releases/releases/latest"><img src="https://img.shields.io/github/v/release/5DHelLD5/dynamic-audio-releases?style=for-the-badge&label=release&labelColor=1f1b2e&color=a855f7" alt="Latest release"></a>
-  <img src="https://img.shields.io/badge/macOS-27%2B-111111?style=for-the-badge&logo=apple&logoColor=white&labelColor=1f1b2e" alt="macOS 27 or later">
-  <img src="https://img.shields.io/badge/price-free-1fc27a?style=for-the-badge&labelColor=1f1b2e" alt="Free">
-  <a href="https://github.com/5DHelLD5/dynamic-audio-releases/releases"><img src="https://img.shields.io/github/downloads/5DHelLD5/dynamic-audio-releases/total?style=for-the-badge&label=downloads&labelColor=1f1b2e&color=ec4899" alt="Downloads"></a>
+  <strong>Control your music from the MacBook notch.</strong><br>
+  Album art, live spectrum and synced lyrics. Works on external displays too.
 </p>
 
 <p align="center">
-  Your MacBook's notch, alive. Music with a spectrum measured from the real sound,<br>
-  volume and brightness, battery and headphones, a file shelf, timers,<br>
-  and what Claude Code and Codex are doing right now.
+  <a href="https://github.com/5DHelLD5/dynamic-audio-releases/releases/latest"><img src="assets/download-en.svg" alt="Download for macOS" width="256"></a><br>
+  <sub>Free · Apple silicon · macOS 27 or later</sub>
 </p>
 
 <p align="center">
-  <a href="https://github.com/5DHelLD5/dynamic-audio-releases/releases/latest"><img src="assets/download-en.svg" width="300" alt="Download for macOS"></a>
+  <a href="#install">Install</a> &nbsp; · &nbsp;
+  <a href="#music">Music</a> &nbsp; · &nbsp;
+  <a href="#beyond-music">Beyond music</a> &nbsp; · &nbsp;
+  <a href="#shortcuts">Shortcuts</a> &nbsp; · &nbsp;
+  <a href="#help">Help</a>
 </p>
-
-<p align="center">
-  <a href="https://web.tribute.tg/d/TQG"><img src="https://img.shields.io/badge/Support_the_author-Tribute-229ED9?style=for-the-badge&labelColor=1f1b2e" alt="Support the author via Tribute"></a>
-</p>
-
-<p align="center">
-  <a href="#what-it-does">Features</a> ·
-  <a href="#install">Install</a> ·
-  <a href="#if-it-does-not-open">Won't open?</a> ·
-  <a href="#uninstall">Uninstall</a> ·
-  <a href="#privacy">Privacy</a> ·
-  <a href="#help">Help</a> ·
-  <a href="#support-the-author">Support</a>
-</p>
-
----
-
-## What it does
-
-### Music
-- The cover and a **live spectrum** right at the notch, in 23 styles. The spectrum comes from your Mac's actual audio, measured as it plays and never recorded.
-- An expanded player with seeking, volume, likes, AirPlay and a sleep timer that fades out.
-- **Lyrics** that fill with color as they are sung, under the notch or in the player.
-- **Stage**: when your Mac sits idle while music plays, the screen turns into a stage with the cover, the lyrics and the visualizer.
-- **Music stats**: how much you listened this week, your top tracks and artists.
-- Works with any player macOS shows in Control Center.
-
-### Claude Code and Codex
-While an agent works, the island shows what it is doing, how long it has been at it and how much of your limits is left. When Claude asks for permission, you can allow or deny it right from the island. When it finishes, you see it.
-
-<p align="center">
-  <img src="assets/agents-en.png" width="588" alt="Three Claude Code sessions with their current steps, and the Claude and Codex limits">
-</p>
-
-<p align="center">
-  <img src="assets/done-en.png" width="457" alt="Claude finished in weather-app, last step: an edit to ContentView.swift">
-</p>
-
-### HUDs worth looking at
-Volume and brightness with a scale, headphones with the battery of each bud, meetings with a Join button, a mouse or keyboard running low, external drives, timers, Caps Lock and the keyboard layout. They appear in the island and stay out of your way.
-
-<p align="center">
-  <img src="assets/volume-en.png" width="415" alt="Volume at 62">
-  <img src="assets/brightness-en.png" width="415" alt="Brightness at 80">
-</p>
-
-<p align="center">
-  <img src="assets/headphones-en.png" width="436" alt="AirPods Pro connected, with the battery of each bud and the case">
-  <img src="assets/event-en.png" width="457" alt="A team call in 5 minutes, with a Join button">
-</p>
-
-<p align="center">
-  <img src="assets/mouse-en.png" width="366" alt="Magic Mouse battery almost empty">
-  <img src="assets/timer-en.png" width="383" alt="A 25-minute timer at the notch">
-</p>
-
-### When nothing is playing
-The time and date, the weather in your city, CPU and memory load and the battery, one glance away.
-
-### And more
-| | |
-|---|---|
-| **Clipboard history** | Everything you copied, one shortcut away |
-| **Shelf and AirDrop** | Drop files on the island to keep them handy or send them on |
-| **Downloads and scripts** | Browser downloads and any command's progress at the notch |
-| **External drives** | A card when a drive connects, and eject from the island |
-| **Timer and Pomodoro** | The countdown lives at the notch |
-| **Keep awake** | Your Mac stays awake for as long as you need |
-| **Microphone** | Mute with one shortcut, with a red dot while you are muted on a call |
-| **Mirror** | A quick camera check before a call |
-| **English and Russian** | Follows your system language, or pick one in Settings |
-
-### Settings that explain themselves
-Every feature has its own switch, and the Overview page shows them all at once.
-
-<p align="center">
-  <img src="assets/settings-en.png" width="700" alt="Dynamic Audio settings, the Overview page">
-</p>
-
----
 
 ## Install
 
-You need macOS 27 or later on an Apple silicon Mac. The island is made for MacBooks with a notch; on other displays it becomes a glass capsule at the top edge of the screen.
+1. Under **Assets** in the [latest release](https://github.com/5DHelLD5/dynamic-audio-releases/releases/latest), download the ZIP starting with `Dynamic-Audio-`. Skip **Source code**.
+2. Unzip the file, drag **Dynamic Audio.app** to **Applications** and open it. Choose the features you want in setup.
+3. Play a song. Move the pointer to the top center of the screen or press <kbd>⌃ ⌥ I</kbd> to open the island.
 
-1. Download `Dynamic-Audio-X.Y.zip` from the [latest release](https://github.com/5DHelLD5/dynamic-audio-releases/releases/latest).
-2. Unzip it and drag **Dynamic Audio.app** into **Applications**.
-3. Open it. A short setup asks which features you want and only for the permissions they need.
+[First launch blocked?](SUPPORT.md#first-launch) · [Using an external display?](SUPPORT.md#displays) · [Release notes](https://github.com/5DHelLD5/dynamic-audio-releases/releases)
 
-Updates install themselves after a check of the developer's signature.
+## Music
 
----
+Dynamic Audio follows **Now Playing** in macOS Control Center. Keep using Apple Music, Spotify, Yandex Music or a browser. The available controls depend on the player.
 
-## If it does not open
+Drag the playhead to seek, switch the sound output with AirPlay or set a sleep timer that fades the music out. When synced lyrics are available, click the current line to see the full song.
 
-Dynamic Audio is signed but not yet notarized by Apple, so macOS may block the first launch.
+### Full-screen Stage
 
-- **"Dynamic Audio is damaged and can't be opened."** It is not damaged. Run this in Terminal, then open the app again:
-  ```bash
-  xattr -cr "/Applications/Dynamic Audio.app"
-  ```
-- **"Apple could not verify it is free of malware."** Open **System Settings → Privacy & Security**, scroll down to Dynamic Audio and click **Open Anyway**.
+Hover over the artwork and click **Stage**. The cover, lyrics and spectrum fill the screen. Press <kbd>Esc</kbd> to return, or set Stage to start when your Mac is idle in **Settings → Music → Stage**.
 
----
+<p align="center">
+  <img src="assets/stage-en.webp" alt="Stage showing the current line, track progress, playback controls and spectrum" width="100%">
+</p>
 
-## Uninstall
+### Make it yours
 
-If you connected Claude Code, first open **Settings → Claude and Codex** and click **Disconnect…**. This removes the app's hooks from `~/.claude/settings.json`.
+Preview **16 styles** in **Settings → Style Gallery**. Mix **4 player layouts** with **9 compact views** and **30 visualizers**, from mirrored bars to flowing Silk. Save your own combination.
 
-Then click **Settings → General → Reset all settings…**. This deletes your settings, the Yandex Music sign-in, pinned clipboard items, shelf copies, listening stats and caches. Dynamic Audio restarts clean: quit it from its menu bar menu and move it from Applications to the Trash.
+<details>
+<summary><strong>See the gallery and recreate the player above</strong></summary>
 
----
+<p align="center">
+  <img src="assets/styles-en.webp" alt="The Style Gallery in Settings with the North preset selected" width="100%">
+</p>
 
-## Permissions
+1. Choose **Record** in **Music → Player**. Turn on **Shimmering background** and turn off the blurred artwork behind the controls.
+2. In **Visualizer → Style**, choose **Expanded**, **Mirror** and 30 bars. In **Color**, set a blue-to-pink gradient.
+3. Choose **Neon** under **Effects → Rim**. Use **Music → Buttons** to arrange the controls and **Music → Notch** to change the compact view.
 
-Each permission is asked for only when you turn on the feature that needs it.
+</details>
 
-| Permission | What for |
-|---|---|
-| System audio recording | The live spectrum |
-| Accessibility | "Copied" and "Pasted", pasting from the history |
-| Calendar | Meeting reminders |
-| Camera | The mirror |
-| Automation of Music | The like button for Apple Music |
+## Beyond music
 
----
+Check the volume without losing sight of the track. See the charge of each AirPod and the case when available, or join a meeting from the calendar reminder.
 
-## Privacy
+<p align="center">
+  <picture>
+    <source media="(max-width: 640px)" srcset="assets/alerts-small-en.webp">
+    <img src="assets/alerts-en.webp" alt="Volume and brightness above the desktop, AirPods battery levels and a team call with a Join button" width="100%">
+  </picture>
+</p>
 
-No account, no analytics, no ads. Audio, camera, calendar and clipboard are handled on your Mac only. The app goes online only for lyrics (track title and artist), update checks on GitHub and, once you set them up, the weather (the city name goes to Open-Meteo), Yandex Music and the Stage's sharp cover (track title and artist go to Yandex Music if you signed in, otherwise to Apple's catalog). Each can be switched off in Settings. Details: [PRIVACY.md](PRIVACY.md).
+- **Clipboard and shelf.** Pin a snippet for later. Drag files onto the island, bundle them into a ZIP or send them with AirDrop.
+- **Focus and calls.** Start a Pomodoro, keep the Mac awake, check the camera in Mirror or mute the microphone with a shortcut.
+- **Between tracks.** See the time, weather, battery level, CPU and memory use, your next meeting or a plan from Daylo.
 
----
+### Claude Code and Codex
+
+Follow each session’s current step, elapsed time and remaining limits when available. Get a notification when an agent finishes or needs you. You can also review Claude Code permission requests from the island.
+
+<p align="center">
+  <img src="assets/agents-en.webp" alt="Two active sessions with their project, current action, elapsed time and remaining usage limits" width="670">
+</p>
+
+Codex uses local session logs. To connect Claude Code, open **Settings → Claude and Codex → Connect…** and restart existing sessions. [How the integration works](SUPPORT.md#agents)
+
+## Shortcuts
+
+| Shortcut | Action |
+| --- | --- |
+| <kbd>⌃ ⌥ I</kbd> | Open or close the island |
+| <kbd>⌃ ⌥ V</kbd> | Show clipboard history |
+| <kbd>⌃ ⌥ M</kbd> | Mute or unmute the microphone |
+| <kbd>⌘ F</kbd> | Search within Settings |
+
+**⌃** is Control and **⌥** is Option. Swipe left or right with two fingers over the island to skip tracks. Hold **Option** and scroll to adjust brightness. Customize these gestures in **Settings → Gestures and clicks**.
 
 ## Help
 
-- **Something is broken:** check [If it does not open](#if-it-does-not-open), then open a [bug report](https://github.com/5DHelLD5/dynamic-audio-releases/issues/new?template=bug_report.yml) with your Dynamic Audio version (Settings → About) and macOS version.
-- **An idea:** open a [feature request](https://github.com/5DHelLD5/dynamic-audio-releases/issues/new?template=feature_request.yml).
-- **A security issue:** report it privately, see [SECURITY.md](SECURITY.md).
-- **Documents:** [LICENSE.md](LICENSE.md), [PRIVACY.md](PRIVACY.md), [TRADEMARKS.md](TRADEMARKS.md), [SUPPORT.md](SUPPORT.md).
+<details>
+<summary><strong>Does it work without a notch?</strong></summary>
 
----
+Yes. Choose a display in **Settings → General → Screen for the island** and enable **On screens without a notch**. A glass capsule appears at the top edge. You can change its appearance or use **All displays**.
+
+</details>
+
+<details>
+<summary><strong>Which permissions do I need?</strong></summary>
+
+Start with the features you use. In **Settings → Permissions** you can review each request. System sound capture drives the live spectrum. Accessibility enables direct paste, Calendar powers meeting reminders, Camera is for Mirror and Automation lets you favorite a track in Apple Music.
+
+</details>
+
+<details>
+<summary><strong>Where does my data go?</strong></summary>
+
+No Dynamic Audio account, ads or analytics. Audio is analyzed on this Mac without saving a recording. Lyrics and sharper covers can send the artist and track title to music services. [Data and online requests](PRIVACY.md)
+
+</details>
+
+[Troubleshooting](SUPPORT.md) · [Updates and removal](SUPPORT.md#updates-and-removal) · [Report a bug](https://github.com/5DHelLD5/dynamic-audio-releases/issues/new?template=bug_report.yml) · [Suggest a feature](https://github.com/5DHelLD5/dynamic-audio-releases/issues/new?template=feature_request.yml)
+
+Found a security issue? [Report it privately](SECURITY.md).
 
 ## Support the author
 
-Dynamic Audio is free, with no trial, ads or sign-up. If it earned its place at your notch, you can support the author with any amount. It is voluntary and unlocks nothing.
-
-Donations go through [Tribute](https://web.tribute.tg/d/TQG). Pay by card in your browser with just an email address, or right in Telegram.
-
-A star on this repository helps other people find the app too.
+Dynamic Audio is free. If you enjoy it, star this repository or [support 5DHelLD5 on Tribute](https://web.tribute.tg/d/TQG). Every feature is available without a donation.
 
 ---
 
 <p align="center">
-  <sub>© 2026 5DHelLD5. Free to use, see the <a href="LICENSE.md">license</a>. This repository holds releases only; the source code is closed.</sub><br>
-  <sub>Apple, Mac, MacBook and macOS are trademarks of Apple Inc. Claude belongs to Anthropic and Codex to OpenAI. Dynamic Audio is not affiliated with them.</sub>
+  <sub>© 2026 5DHelLD5 · Official releases · Closed source</sub><br>
+  <sub><a href="LICENSE.md">License</a> · <a href="PRIVACY.md">Privacy</a> · <a href="TRADEMARKS.md">Trademarks</a> · <a href="https://github.com/5DHelLD5/dynamic-audio-releases/releases/latest">Download Dynamic Audio</a></sub>
 </p>

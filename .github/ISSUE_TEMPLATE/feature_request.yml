@@ -6,7 +6,7 @@ body:
     id: problem
     attributes:
       label: What problem would it solve? · Какую задачу это решит?
-      description: Describe the situation, not only the solution. · Опишите ситуацию, а не только решение.
+      description: What are you doing when you need this? · В какой ситуации это пригодится?
     validations:
       required: true
   - type: textarea
@@ -17,3 +17,4 @@ body:
     id: extra
     attributes:
       label: Examples or sketches · Примеры и наброски
+      description: Please hide private information before uploading images. · Скройте личные данные на изображениях.

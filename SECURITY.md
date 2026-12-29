@@ -16,8 +16,8 @@ Please include:
 - Please wait for the fix to ship before you talk about the issue in public.
 - If you want credit, you will get it in the release notes.
 
-Only the latest release gets fixes. The app installs updates itself, and only when the update is signed by the author.
+Only the latest release gets fixes. When you choose to update, Dynamic Audio checks the signature, developer team and app identifier before installation.
 
 ## По-русски
 
-Об уязвимостях сообщайте приватно по ссылке выше, а не в открытом issue. Укажите, в чём проблема, как её повторить, и версии Dynamic Audio и macOS.
+[Сообщить об уязвимости приватно](https://github.com/5DHelLD5/dynamic-audio-releases/security/advisories/new). Опишите возможные последствия и шаги для воспроизведения. Укажите версии Dynamic Audio и macOS. Не публикуйте подробности в открытом обсуждении до выхода исправления.
