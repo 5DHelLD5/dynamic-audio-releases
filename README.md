@@ -1,5 +1,5 @@
 <p align="center">
-  <strong>English</strong> · <a href="README.ru.md">Русский</a> &nbsp; · &nbsp; <a href="https://web.tribute.tg/d/TQG">Support the author</a>
+  <strong>English</strong> · <a href="README.ru.md">Русский</a> &nbsp; · &nbsp; <a href="https://web.tribute.tg/d/TQG">Support</a>
 </p>
 
 <p align="center">
@@ -21,16 +21,16 @@
 </p>
 
 <p align="center">
-  <a href="#install">Install</a> &nbsp; · &nbsp;
-  <a href="#music">Music</a> &nbsp; · &nbsp;
-  <a href="#beyond-music">Beyond music</a> &nbsp; · &nbsp;
-  <a href="#shortcuts">Shortcuts</a> &nbsp; · &nbsp;
+  <a href="#install">Install</a> &emsp;
+  <a href="#music">Music</a> &emsp;
+  <a href="#beyond-music">Beyond&nbsp;music</a> &emsp;
+  <a href="#shortcuts">Shortcuts</a> &emsp;
   <a href="#help">Help</a>
 </p>
 
 ## Install
 
-1. Under **Assets** in the [latest release](https://github.com/5DHelLD5/dynamic-audio-releases/releases/latest), download the ZIP starting with `Dynamic-Audio-`. Skip **Source code**.
+1. In the [latest release](https://github.com/5DHelLD5/dynamic-audio-releases/releases/latest), open **Assets** and download the ZIP starting with `Dynamic-Audio-`. Skip **Source code**.
 2. Unzip the file, drag **Dynamic Audio.app** to **Applications** and open it. Choose the features you want in setup.
 3. Play a song. Move the pointer to the top center of the screen or press <kbd>⌃ ⌥ I</kbd> to open the island.
 
@@ -41,6 +41,8 @@
 Dynamic Audio follows **Now Playing** in macOS Control Center. Keep using Apple Music, Spotify, Yandex Music or a browser. The available controls depend on the player.
 
 Drag the playhead to seek, switch the sound output with AirPlay or set a sleep timer that fades the music out. When synced lyrics are available, click the current line to see the full song.
+
+The **live spectrum** follows the audio playing on your Mac. Turn on system sound capture in **Settings → Permissions**, or use the simulated visualizer. Turn on **Music summary** under **Music → Summary** for a tab with your listening time, top tracks and artists this week.
 
 ### Full-screen Stage
 
@@ -54,8 +56,15 @@ Hover over the artwork and click **Stage**. The cover, lyrics and spectrum fill 
 
 Preview **16 styles** in **Settings → Style Gallery**. Mix **4 player layouts** with **9 compact views** and **30 visualizers**, from mirrored bars to flowing Silk. Save your own combination.
 
+<p align="center">
+  <picture>
+    <source media="(max-width: 640px)" srcset="assets/layouts-small-en.webp">
+    <img src="assets/layouts-en.webp" alt="Player layouts and styles. Classic with North, Big cover with Midnight, Minimal with Cassiopeia and Record with Analog." width="100%">
+  </picture>
+</p>
+
 <details>
-<summary><strong>See the gallery and recreate the player above</strong></summary>
+<summary><strong>See the gallery and recreate the cover image</strong></summary>
 
 <p align="center">
   <img src="assets/styles-en.webp" alt="The Style Gallery in Settings with the North preset selected" width="100%">
@@ -82,6 +91,15 @@ Check the volume without losing sight of the track. See the charge of each AirPo
 - **Focus and calls.** Start a Pomodoro, keep the Mac awake, check the camera in Mirror or mute the microphone with a shortcut.
 - **Between tracks.** See the time, weather, battery level, CPU and memory use, your next meeting or a plan from Daylo.
 
+<details>
+<summary><strong>File tools, downloads and notifications</strong></summary>
+
+- **Convert a file.** Open its menu on the shelf to convert an image to PNG, JPEG or HEIC, remove a background, make a PDF or compress a video. The result appears next to the original.
+- **Track progress.** In **Notifications → Progress**, turn on browser downloads or copy the example for showing progress from a build, render or backup script.
+- **Tune alerts.** Under **Notifications → Look & Sound**, try 12 meter styles for volume and brightness. In **Devices**, choose alerts for drives, headphones and low mouse or keyboard batteries.
+
+</details>
+
 ### Claude Code and Codex
 
 Follow each session’s current step, elapsed time and remaining limits when available. Get a notification when an agent finishes or needs you. You can also review Claude Code permission requests from the island.
@@ -101,6 +119,13 @@ Codex uses local session logs. To connect Claude Code, open **Settings → Claud
 | <kbd>⌃ ⌥ M</kbd> | Mute or unmute the microphone |
 | <kbd>⌘ F</kbd> | Search within Settings |
 
+<details>
+<summary><strong>Paste without formatting and search clipboard history</strong></summary>
+
+Press <kbd>⌃ ⌥ V</kbd> and start typing to search. Use the arrow keys to select an item, then <kbd>Return</kbd> to paste or <kbd>⌥ Return</kbd> for plain text. Press <kbd>⌘ 1</kbd> through <kbd>⌘ 9</kbd> to pick one of the first nine items directly.
+
+</details>
+
 **⌃** is Control and **⌥** is Option. Swipe left or right with two fingers over the island to skip tracks. Hold **Option** and scroll to adjust brightness. Customize these gestures in **Settings → Gestures and clicks**.
 
 ## Help
@@ -109,6 +134,13 @@ Codex uses local session logs. To connect Claude Code, open **Settings → Claud
 <summary><strong>Does it work without a notch?</strong></summary>
 
 Yes. Choose a display in **Settings → General → Screen for the island** and enable **On screens without a notch**. A glass capsule appears at the top edge. You can change its appearance or use **All displays**.
+
+</details>
+
+<details>
+<summary><strong>How do I switch languages?</strong></summary>
+
+In **Settings → General → Language**, choose English, Russian or the system default. Dynamic Audio restarts when the language changes.
 
 </details>
 
